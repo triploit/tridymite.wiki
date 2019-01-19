@@ -1,5 +1,3 @@
-# Contents
-
 * [For package developers]()
   * Creating a simple package
     * Creating the package.yaml
